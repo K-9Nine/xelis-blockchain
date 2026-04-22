@@ -12,7 +12,7 @@ blake3 = "1.5.1"
 hex = "0.4.3"
 serde = { version = "1", features = ["derive", "rc"] }
 serde_json = "1"
-rand = "0.8.5"
+rand = "0.8.6"
 bulletproofs = { git = "https://github.com/xelis-project/bulletproofs", branch = "main", version = "5.0.2" }
 curve25519-dalek = { version = "4.1.1", features = ["digest", "group", "rand_core", "serde", "ecdlp"], git = "https://github.com/xelis-project/curve25519-dalek", branch = "main" }
 merlin = "3.0.0"
@@ -27,7 +27,7 @@ anyhow = "1.0.81"
 log = "0.4"
 fern = { version = "0.6", features = ["colored", "date-based"] }
 chrono = "0.4.35"
-tokio = { version = "1.36", features = ["macros", "signal", "time", "sync"], optional = true }
+tokio = { version = "1.38", features = ["macros", "signal", "time", "sync"], optional = true }
 reqwest = { version = "0.11.25", default-features = false, features = ["json", "rustls"], optional = true }
 clap = { version = "4.5.2", features = ["derive"], optional = true }
 crossterm = "0.27.0"
@@ -47,7 +47,7 @@ tokio-tungstenite = { version = "0.21", features = ["rustls-tls-native-roots"] }
 primitive-types = { version = "0.12.2", features = ["serde"] }
 
 [dev-dependencies]
-tokio = { version = "1.36", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
 
 [features]
 nightly = ["xelis-hash/nightly"]
